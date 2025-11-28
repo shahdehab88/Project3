@@ -1,0 +1,180 @@
+#header{
+    background-image:linear-gradient(rgba(0, 0, 0, 0.7),rgba(0, 0, 0, 0.7)),url(./images/intro-bg.jpg);
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-position: center;
+    background-attachment: fixed;
+   
+}
+
+#CONTACT{
+    background-image:linear-gradient(rgba(38, 109, 231, 0.7),rgba(38, 109, 231, 0.7)),url(./images/overlay-bg.jpg);
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-position: center;
+    background-attachment: fixed;
+}
+
+.nav-link{
+    color: #ffffff !important;
+    font-weight: 700;
+}
+.navbar-brand{
+    color: #ffffff;
+}
+
+.nav-item  a:hover{
+    text-decoration:underline;
+    color: #ffffff;
+}
+
+.text-center h1{
+    font-size: 4.7em;
+}
+
+.ser-text{
+    text-align: center;
+}
+
+.line1{
+    height: 3px;
+    width: 100px;
+    background-color: #0078ff;
+}
+
+.About-me{
+    font-size: 23px;
+    font-weight: 200;
+}
+
+.about-title{
+    font-size: 1.0em
+}
+
+.line2{
+    width: 40px;
+    height: 5px;
+    background-color: #0078ff;
+    margin: 0 auto;
+}
+
+.num-right{
+    text-align: right ;
+}
+
+textarea{
+    height: 100px;
+}
+
+.socials i{
+    height: 40px;
+    width: 40px;
+    margin: auto;
+    font-size: 1.7rem;
+    border-radius: 50%;
+    box-shadow: 0 0 0 3px #0078ff;
+    transition: all 0.3s;
+}
+
+.ii{
+  display: flex;
+  margin: 30px;
+  text-align: center ;
+}
+
+.bb{
+    width: 200px;
+}
+
+.socials i:hover{
+    color: #ffffff;
+    background-color: #0078ff;
+}
+
+.img-fluid:hover{
+    transform: scale(2,2);
+    transition: all 4s;
+}
+
+.img-fluid{
+    max-width: 100%;
+    height: auto;  
+    vertical-align: middle;
+    border-style: none;
+}
+
+.work-img{
+    overflow: hidden;
+}
+
+.design{
+    height: 80px;
+    width: 80px;
+    font-size: 1.7rem;
+    border-radius: 90%;
+    border: 4px solid #0078ff;
+    margin: auto;
+    display: flex;
+    justify-content: center;
+    align-items: center ;
+    transition: all 0.3s;
+}
+
+.design i{
+    font-size: 40px;
+}
+
+.design:hover{
+    
+    color: #ffffff;
+    background-color: #0078ff;
+    box-shadow: 0 0 0 7px #1984fe81;
+
+}
+
+#BeforePortfolio{
+    background-image:linear-gradient(rgba(0, 128, 255, 0.62),rgba(0, 111, 222, 0.62)),url(./images/post-3.jpg);
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-position: center;
+    background-attachment: fixed;
+    height: 400px;
+}
+
+.designn{
+    height: 80px;
+    width: 80px;
+    font-size: 1.7rem;
+    border-radius: 90%;
+    border: 10px solid #e2ebf4;
+    margin: auto;
+    display: flex;
+    justify-content: center;
+    align-items: center ;
+}
+
+.post-author {
+    text-align: left;
+    height: 50px;
+}
+
+.post-author img{
+    width: 50px;
+    height: 50px;
+}
+
+.post-date i{
+    text-align: end;
+}
+
+.overlay-mf {
+    position: absolute;
+    top: 0;
+    left: 0px;
+    padding: 0;
+    height: 100%;
+    width: 100%;
+    opacity: .7;
+}
+   
+
